@@ -1,0 +1,11 @@
+gradio
+torch
+torchvision
+timm
+facenet-pytorch
+numpy
+Pillow
+opencv-python
+pytorch-grad-cam
+matplotlib
+tensorflow
